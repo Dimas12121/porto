@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Disallow admin and private areas
+Disallow: /admin
+Disallow: /api/
+Disallow: /storage/framework/
+Disallow: /vendor/
+
+# Sitemap location
+Sitemap: https://brodims.my.id/sitemap.xml
